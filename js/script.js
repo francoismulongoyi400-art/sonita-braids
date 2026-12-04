@@ -1,5 +1,5 @@
 /* =========================================================
-   Sonita Braids – site scripts (plain JavaScript)
+   Sonita Beauty – site scripts (plain JavaScript)
    ---------------------------------------------------------
    EDIT HERE: business hours, prices, durations and links.
    Leave a price or duration as "" to show "Price TBA" /
