@@ -529,8 +529,8 @@ button {
   position: absolute;
   top: -1.4rem;
   right: -.5rem;
-  font-family: var(--script);
-  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  font-style:italic;
+  font-size: 20px;
   color: var(--gold-l);
   line-height: 1;
   z-index: 4;
@@ -585,20 +585,20 @@ button {
   height: 54px;
   border-radius: 50%;
   background: var(--champagne);
-  color: var(--choc-2);
+  color: rgb(38, 1, 1);
   display: inline-grid;
   place-items: center;
   margin-bottom: .7rem;
 }
 
-.feature h3 {
-  font-size: 1.25rem;
+.feature h2 {
+  font-size: 1.50rem;
   margin-bottom: .15em;
 }
 
 .feature p {
   font-size: .85rem;
-  color: var(--muted);
+  color: rgb(0, 0, 0);
   margin: 0;
 }
 
